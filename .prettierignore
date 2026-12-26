@@ -1,0 +1,6 @@
+README.md
+deployments/
+target/
+dist/
+package-lock.json
+**/test_snapshots/

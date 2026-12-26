@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+dist/
+.stellar/
+# the server's throwaway test keys
+.data/
+deployments/local*.json
+test_snapshots/
+test-results/
+playwright-report/
+*.log

@@ -1,0 +1,942 @@
+{
+  "network": "testnet",
+  "contract": "CCABIYY3UZ46OIFYA4BWE6G2YJDHQ27ZR2GHHLWM2ZMKIWHB5GTEDP4R",
+  "term": {
+    "id": 2,
+    "families": 30,
+    "weeksTaught": 6,
+    "weeks": 8,
+    "teacher": "GCFAQRWWISEYT6V3NJTPMKAM5MHCT4UYAWCWSCF3J3I3IUPDW2VIC724",
+    "potBeforeRefund": "6000000000",
+    "potAfterRefund": "0",
+    "teacherReceived": "18000000000",
+    "refund": {
+      "hash": "2d5d4d568a0e21c6b1b714c82887d42ad58024aa1b9dd5ca6d0237b7196d10be",
+      "pressedBy": "GA2NUXSZZVZQA6PBWRVATLIA2VX3V5OLVC6COEN6NGJZ4UINRNRQM2S5",
+      "perFamily": "200000000",
+      "familiesRefunded": 30,
+      "instructions": 6168771,
+      "entriesRead": 5,
+      "entriesWritten": 32,
+      "bytesWritten": 4580,
+      "eventBytes": 7472
+    },
+    "studentWithNoMoney": {
+      "account": "GDNGRDUYSJGQIS5XT5LYQT6BOTQP6L3PWDLN2TU4CEEE7WDYOHVU3ZAR",
+      "xlm": "0.0000000",
+      "reservesSponsored": 2
+    },
+    "transactions": [
+      {
+        "what": "Teacher created term 2",
+        "hash": "37980a82434389612698e2d9fccc5935c959dfb4e805dba2083cc76204f51f1c"
+      },
+      {
+        "what": "Week 1: the teacher opens class",
+        "hash": "0a9e583f6635141efa12e2d528a3de3131c56ea85aa70cdae7a82a1444706ebe"
+      },
+      {
+        "what": "Week 1: enough students are in, so the week's fees go to the teacher",
+        "hash": "b32f6d6e076ee02fa52de58132f07ee687f8dbc1c4038cd3263bedd114452f8c"
+      },
+      {
+        "what": "Week 2: the teacher opens class",
+        "hash": "98eb4b06c998229a5cc0bbd1a4022e5fa2a71a5e1194b48c64522e26dad7c3f9"
+      },
+      {
+        "what": "Week 2: enough students are in, so the week's fees go to the teacher",
+        "hash": "8cc1a810ce7268beb7207ccd177a9a0fbe59a2668a2ce744d3b5971a5b7b2e31"
+      },
+      {
+        "what": "Week 3: the teacher opens class",
+        "hash": "b0e58f15f0fb70b5b70cb2c059c80559e0a1ef239625bcc368f7c5500f59e9ff"
+      },
+      {
+        "what": "Week 3: enough students are in, so the week's fees go to the teacher",
+        "hash": "01cf0094aa3409558a04891d7c6db454ce3a5bc3feb058bf0031ee7b656f5faa"
+      },
+      {
+        "what": "Week 4: the teacher opens class",
+        "hash": "8857f1b91af077503e8355e71af8fb4819ea3360bb2ee15c0e35f9f9373266fa"
+      },
+      {
+        "what": "Week 4: enough students are in, so the week's fees go to the teacher",
+        "hash": "7bd95d803220a0c95695a34dc4a4971f09675a468ff01584dbc01afa2936e149"
+      },
+      {
+        "what": "Week 5: the teacher opens class",
+        "hash": "62012ce90bf075fed8b69bbb8bbe29850faca0f34cce53e06840f2aba86d458d"
+      },
+      {
+        "what": "Week 5: enough students are in, so the week's fees go to the teacher",
+        "hash": "0d883fabd189d7dace958d77412c8abc769dc3928dfed990d75e938c9457a4df"
+      },
+      {
+        "what": "Week 6: the teacher opens class",
+        "hash": "5969d22bd7ff550c88a0e66e8ce083fe67aa31a946dd16b53d5949d1b1faea18"
+      },
+      {
+        "what": "Week 6: enough students are in, so the week's fees go to the teacher",
+        "hash": "3dbdc53e8f16986b07515d8c4776541f259bd3dde53880f495c3ec3d78cbdc90"
+      },
+      {
+        "what": "Parent 1 presses \"Class dismissed\" for 30 families",
+        "hash": "2d5d4d568a0e21c6b1b714c82887d42ad58024aa1b9dd5ca6d0237b7196d10be"
+      },
+      {
+        "what": "Teacher created term 4",
+        "hash": "894c752714c89cd729969352c69b83f53ee45b10466a32dcb6856ea8338b1757"
+      },
+      {
+        "what": "Parent 1 presses \"Class dismissed\" for 40 families",
+        "hash": "fa669b6bb9897f83b7c99742c76de70bbe7bd5e92dbb78d1eb7e058680f1c2e0"
+      }
+    ],
+    "checkIns": [
+      {
+        "week": 1,
+        "family": 6,
+        "hash": "f3523795bd93177f4a292ce8223b778880af9d222db20a84d6a7984b85681c13"
+      },
+      {
+        "week": 1,
+        "family": 9,
+        "hash": "3de3e24fac8eb0d7b6ff5eb75318318a28921640e7f5b926d9d9b2d328d60e2b"
+      },
+      {
+        "week": 1,
+        "family": 3,
+        "hash": "52baa194faf3610b4790e7f5cf9cb0deafa316b68c2e67a87abeddd0ab90336b"
+      },
+      {
+        "week": 1,
+        "family": 4,
+        "hash": "ded618dceda4e5cdebbbc234041b8fef998d00baf3dec90921be4d09487c24c2"
+      },
+      {
+        "week": 1,
+        "family": 15,
+        "hash": "be5834d43a259975b39c57cd7d9a94a64f332d10823762b564a63f3785639f0b"
+      },
+      {
+        "week": 1,
+        "family": 5,
+        "hash": "666e0bb66f374f29c9cc2b0cbdb8151d2a96ef2b40a573b9a7e5662225827b5a"
+      },
+      {
+        "week": 1,
+        "family": 11,
+        "hash": "dbad43185f206804c06b4bc30d1669796bf29959071cb068b64cd448fc56a656"
+      },
+      {
+        "week": 1,
+        "family": 14,
+        "hash": "f232e5272a641bbcd2be96394232d21f3b76d879c36e9df2a96ab0a4b4e114ba"
+      },
+      {
+        "week": 1,
+        "family": 27,
+        "hash": "cc321f6a3fa9f435a832af4514c1d0a5f6f20caae0d022bc5da74d95e8d5b502"
+      },
+      {
+        "week": 1,
+        "family": 21,
+        "hash": "ad6a0939df5bfeba540f0e39fdb14b12a37eba54f73643e0f3cd852f340ee0b5"
+      },
+      {
+        "week": 1,
+        "family": 28,
+        "hash": "e4e392d687b4db63c77e80927bd6ed2bae46280fc0aa0144359485eb6e16a659"
+      },
+      {
+        "week": 1,
+        "family": 26,
+        "hash": "94174a3ce8c95996abb4d0b14d356a9202f49dfe5f3464219751aa4880e11d5a"
+      },
+      {
+        "week": 1,
+        "family": 12,
+        "hash": "ed810a2f21f5da83c2ad2111a7fb55175ed7a449fa24aa52ab953a13ccd87d3b"
+      },
+      {
+        "week": 1,
+        "family": 1,
+        "hash": "7096118c3f06110223d80475056adcd5de98a556aed9e0aed2f151e8ede66824"
+      },
+      {
+        "week": 1,
+        "family": 2,
+        "hash": "92ecb9b50da2726190c50b378ad46190a8b2afc0e8b154e82032a067f192093f"
+      },
+      {
+        "week": 1,
+        "family": 7,
+        "hash": "63c0e650e5067e2c94c9b11593b30e74170159aea950e0bd5853c650c6439b2a"
+      },
+      {
+        "week": 1,
+        "family": 13,
+        "hash": "7cb50a068cdb0f6554a13c2d07e0128c8a5ef3e797866e5b91720b6a4389342b"
+      },
+      {
+        "week": 1,
+        "family": 17,
+        "hash": "7bae426ed53a0b3a7a249cf7db701a784bc5c903d48d76e196ce97b05c336189"
+      },
+      {
+        "week": 1,
+        "family": 16,
+        "hash": "63ed4793d602c0a6b3767f516e2b241f77d6ebeb00763eaa20fa44f5b684c0c2"
+      },
+      {
+        "week": 1,
+        "family": 23,
+        "hash": "fd22910711a90eb4455dbc54eba59e040acfa72ad0f8dc3acbf46f74a3dc81dc"
+      },
+      {
+        "week": 1,
+        "family": 29,
+        "hash": "e3c1553ee78e72883dd73c9401d0dba0e00ddf826c35ae8662d2add5c470551d"
+      },
+      {
+        "week": 1,
+        "family": 10,
+        "hash": "16cfd398b6b2932b4e8737ff8c5841b69fbb332291621195b6525cb7b4f46ad5"
+      },
+      {
+        "week": 1,
+        "family": 24,
+        "hash": "dbdbaa41d23bb91a8c05dea3d9dc946757a21be5f0f20c7b1aff84c4cb2f9a28"
+      },
+      {
+        "week": 1,
+        "family": 25,
+        "hash": "6f89388d63a4cbcc25fc4b25aaee359708a60b9385a97849c057585767f1766d"
+      },
+      {
+        "week": 1,
+        "family": 20,
+        "hash": "5e4c7f5852399fa2998d44634ae5bb00fc017833ab18f91a4660f8557c3fb4f9"
+      },
+      {
+        "week": 1,
+        "family": 18,
+        "hash": "272e024e2196b2ec2948e0ad276dd9e89d802ade84f2a6ddef48fb954abdd0e1"
+      },
+      {
+        "week": 1,
+        "family": 22,
+        "hash": "c004871dbc538b821f3c4efd5e60365200fe7b165e1086a3b5d75800b233108c"
+      },
+      {
+        "week": 2,
+        "family": 2,
+        "hash": "ddf14cdc94cf17abcae0aa1b5707fc9e7c6f01bc8aeb083e5672440f21d0aa66"
+      },
+      {
+        "week": 2,
+        "family": 7,
+        "hash": "7d0e9c82e61f00d4bd56ee072f3aefab4540bed0758d2c5d2870f7a4ff51a1fa"
+      },
+      {
+        "week": 2,
+        "family": 5,
+        "hash": "869214e95d75272f0336626251c8959f206d5177775a7a4e13e0ffe57bacc539"
+      },
+      {
+        "week": 2,
+        "family": 13,
+        "hash": "7f16bdfb4a033ccc55cf98d0d6ad24c6494f6cf49ca32ea5add8066a97cadd51"
+      },
+      {
+        "week": 2,
+        "family": 3,
+        "hash": "99edccbca920bf84f71c182859354c752989a0288201816d1f91de6d3f426472"
+      },
+      {
+        "week": 2,
+        "family": 15,
+        "hash": "6c7c7c2224ac4e102f899bfe61ef482dd7d236147dadea48a70e73cf7d0e3e3d"
+      },
+      {
+        "week": 2,
+        "family": 14,
+        "hash": "cdcf6a5eaf1d87b4bcfa0b10d9724ed4387285e3a056556a1da0e228055689e8"
+      },
+      {
+        "week": 2,
+        "family": 12,
+        "hash": "5c590f4676ea30a20eb22e89c9228b34c0fd8ca81f041652fbd3fcc0bc99e48c"
+      },
+      {
+        "week": 2,
+        "family": 29,
+        "hash": "19536cbb72ea477bab23ba9a18f3b5cf9759491a4eb0b3705801cd0d241cbc43"
+      },
+      {
+        "week": 2,
+        "family": 8,
+        "hash": "3b39725be9197644fc1d4d211d97e5cc096d1e821f16aef15937f3544107e9b3"
+      },
+      {
+        "week": 2,
+        "family": 16,
+        "hash": "93e06d2f14f8a3811b926305c305fd050b832371c268c03b3329b1d197ceaa0c"
+      },
+      {
+        "week": 2,
+        "family": 10,
+        "hash": "c8a2f3fb2802e6d0df14f6e10c581f1b984222c2c248cd1d2403bd3414af6b24"
+      },
+      {
+        "week": 2,
+        "family": 27,
+        "hash": "da62f07aad223e06e35b3e0e0842f012971baf4bfb54f80eb33a905497ddebda"
+      },
+      {
+        "week": 2,
+        "family": 25,
+        "hash": "81413d42a94ffe259452a325e6bd6dd2352ccfcf933a399858aefcd43b8beab6"
+      },
+      {
+        "week": 2,
+        "family": 1,
+        "hash": "99f8461fd5596aaca36c9c4d64d8062d7ef1c2823f6de2c93d729590d6ba253e"
+      },
+      {
+        "week": 2,
+        "family": 24,
+        "hash": "bdbf5e04ee7cc7dba1d68219b4cb3973c3e84519d1172d9b57ff899735ae00e5"
+      },
+      {
+        "week": 2,
+        "family": 26,
+        "hash": "be37fe91d939c19b1eb7dcd28e433ef77c55b4196ee55e39b714e6c7dcb4234b"
+      },
+      {
+        "week": 2,
+        "family": 21,
+        "hash": "aee1fc7a79f8853e2660419c88a4d59ca8fbeb701dc075534f16c3da763e7d97"
+      },
+      {
+        "week": 2,
+        "family": 22,
+        "hash": "3be8b59a913ce96f34f2c30b157fe6ab3c4d15969cf05def27fccbac5875a944"
+      },
+      {
+        "week": 2,
+        "family": 4,
+        "hash": "65c6e5c4359ce08e90ab6aca2de0319d71640f8b7f6ae192e781ad88a4797c09"
+      },
+      {
+        "week": 2,
+        "family": 20,
+        "hash": "ae3ed348dee3d526635284f3cfa8cc62c2c778f269d6b027366e8c03751ffb82"
+      },
+      {
+        "week": 2,
+        "family": 9,
+        "hash": "18c64a16f5f3031d066c7763f39757f3c124be2075d41ff929a30a6627bb0cba"
+      },
+      {
+        "week": 2,
+        "family": 23,
+        "hash": "5dc4cde3fb0d7fbc59fefdfba8d6c97068f40fc38a360ce12cac4f83ca413eac"
+      },
+      {
+        "week": 2,
+        "family": 19,
+        "hash": "9b7d0f63d64652ee2a2af4971b7aed675345461a4ef9fade20eab0c1040aaaf6"
+      },
+      {
+        "week": 2,
+        "family": 30,
+        "hash": "2a1ba38529c2118be76123c050166cec0423e8206611c831742be81a6d429b8b"
+      },
+      {
+        "week": 2,
+        "family": 11,
+        "hash": "21d09ca639be93426b8e0614f6a95492c5a083e6e4a744aaf66abffda1d26c7d"
+      },
+      {
+        "week": 2,
+        "family": 18,
+        "hash": "0bf0a4ce7c30d24e99c4b4b324f6866f9d8a8ba37c06d100ce7b93b3189a29e5"
+      },
+      {
+        "week": 3,
+        "family": 5,
+        "hash": "8103fe7810e609ff1d6b4e9c1224aba272ac0dd15bb28ea03bb2f7df07d1eb94"
+      },
+      {
+        "week": 3,
+        "family": 8,
+        "hash": "29539e0bb7ed4cd4dcfd16a8395acf08ecc27266a703666616096e91fffca41d"
+      },
+      {
+        "week": 3,
+        "family": 18,
+        "hash": "73313550c27f63d0e8e35236fc38ac68228179c3999ddef79551b881441839cb"
+      },
+      {
+        "week": 3,
+        "family": 17,
+        "hash": "be32ca30a9f8a60b2b443db9bfd61bed803512ed5ee5a6705d25e59def98e692"
+      },
+      {
+        "week": 3,
+        "family": 25,
+        "hash": "e9047ce5a1ac43b947a01c4adfc328fa81b1de7cd1d55483a2842f15946548fe"
+      },
+      {
+        "week": 3,
+        "family": 9,
+        "hash": "acbe520d0a76469206bff7bef166174e54b893b1926a22861d44f86bd3a519b8"
+      },
+      {
+        "week": 3,
+        "family": 22,
+        "hash": "cf10e35475466d3b852c19be9b1fff3555005a2f69a1353e32d06cfe2b596c1d"
+      },
+      {
+        "week": 3,
+        "family": 7,
+        "hash": "aad0be904895c951cb1788216ca14609042412109f28c2e69e31d0d3c094a3a6"
+      },
+      {
+        "week": 3,
+        "family": 13,
+        "hash": "4d40e19c06fd48a9062c261f0023ccfd69672ae9e568c492d024621a3fb234e5"
+      },
+      {
+        "week": 3,
+        "family": 23,
+        "hash": "e7056325e370e1da4d1d2889aa31b48839313466d68557de41da08c6a5bebeff"
+      },
+      {
+        "week": 3,
+        "family": 1,
+        "hash": "00eb1405fe89262ab470b1c00fc2b938b6d9e6a91c80bee6df77e620b09eb6de"
+      },
+      {
+        "week": 3,
+        "family": 29,
+        "hash": "c30544d096f8b7dbe63470680388d323ac7f51443c4639af24c3900542e79ba9"
+      },
+      {
+        "week": 3,
+        "family": 10,
+        "hash": "d4eb903cee1cf8f65fe1545ca91e6a6fc2316c6e2cefcf59e86e70ad772a7807"
+      },
+      {
+        "week": 3,
+        "family": 11,
+        "hash": "85ca9fa2950f6451838faa13b56a57433f0f3e6dd6fc6c130afdd3b125bdfb65"
+      },
+      {
+        "week": 3,
+        "family": 24,
+        "hash": "dc6a54cfe4376e78548d0c48d24bc9d449b37d2e07ac33027c4b3a249f23f868"
+      },
+      {
+        "week": 3,
+        "family": 20,
+        "hash": "dd364014bb215d8aac351e3ba34fcecb2e36b46cbb84c8c22903b37fb0afa5da"
+      },
+      {
+        "week": 3,
+        "family": 6,
+        "hash": "628b89061a2a79f373aeac467a0ad838de73411d50ed5d3e7538b6198ffbbd73"
+      },
+      {
+        "week": 3,
+        "family": 2,
+        "hash": "a82a047d868201d7acdf7292477543e1745845a99ed06ba9b6b36f787e74f500"
+      },
+      {
+        "week": 3,
+        "family": 3,
+        "hash": "6642f71a4e5b536e0a01b534db57c72619e481d05f9ddf3770123b74eaa366a5"
+      },
+      {
+        "week": 3,
+        "family": 21,
+        "hash": "3fed78d6c70c2cc0cdec1d53e311df65673ee5c41674556e510917ae1c4e33e3"
+      },
+      {
+        "week": 3,
+        "family": 19,
+        "hash": "ba3766848597691edb36d029d418a17711f81579a4cd3259a538c33464278398"
+      },
+      {
+        "week": 3,
+        "family": 30,
+        "hash": "78dc45aff8288b8305acd67248f75ba50f11dc077abf333fc293ae8820266d60"
+      },
+      {
+        "week": 3,
+        "family": 28,
+        "hash": "d6b6b04e4ade92f80e8522de616c77ae5480d88aced0727106dc6caf31a81de5"
+      },
+      {
+        "week": 3,
+        "family": 12,
+        "hash": "8fb4444b324c296d0bfcb712d29699953abf3b2bfc8c6c762a3f37e6a7c7f348"
+      },
+      {
+        "week": 3,
+        "family": 14,
+        "hash": "717876c9f272dfb613b92111394a705a3170df78475fc73cf1969968be68e251"
+      },
+      {
+        "week": 3,
+        "family": 27,
+        "hash": "3a77afa6a248eb5a08732b122bb9fed0be93283adc9ba97f2ff49f51ceffea1b"
+      },
+      {
+        "week": 3,
+        "family": 16,
+        "hash": "35b9f0feda3bde51cd63d72562d24ef501638133fc0a43141ea041e6eb86b648"
+      },
+      {
+        "week": 4,
+        "family": 6,
+        "hash": "123af1cd000938f88d046877bc517ceb948870b44e32f7312d9ce87015ef400d"
+      },
+      {
+        "week": 4,
+        "family": 1,
+        "hash": "24e0171d16a45339d6f40fcbde345261df46e9a455ce4b1b4bb47880323a0ff5"
+      },
+      {
+        "week": 4,
+        "family": 3,
+        "hash": "cf431daf6e11783144971f6c0be56841940cbcd31b64c53df735e5eacba2a9be"
+      },
+      {
+        "week": 4,
+        "family": 8,
+        "hash": "780f4014875e78f629096104cf6e0e4ede57eb4bb37568792f41d22576363638"
+      },
+      {
+        "week": 4,
+        "family": 11,
+        "hash": "f3d58ff83564a29ef0540b729c48a2d34cb6abfee665793e80740af897a42cec"
+      },
+      {
+        "week": 4,
+        "family": 5,
+        "hash": "69ff79219b94025ceb4213971f9dbacf1af3392cf7d26a120dae82976534b6f7"
+      },
+      {
+        "week": 4,
+        "family": 16,
+        "hash": "b87d167835d7d5e2613e7ee4388f8d7183751c940f3630e74b94707adf50a483"
+      },
+      {
+        "week": 4,
+        "family": 10,
+        "hash": "611cbe8f7d2eb637098fe38a29c4c881c47ca20d763f0322717ad234a5277786"
+      },
+      {
+        "week": 4,
+        "family": 12,
+        "hash": "5a8def5495144f86cd9c8892dd263bc7608533f227fb46b8ffa0de59d4a97036"
+      },
+      {
+        "week": 4,
+        "family": 30,
+        "hash": "31da901985259127fb925595841c4b59163942d829d04e8d2c75455a55d48d7d"
+      },
+      {
+        "week": 4,
+        "family": 14,
+        "hash": "eb2e9075d9cb7a759c6b031752186bf7328e41e627f0b2b0ba6c59cde48ab04f"
+      },
+      {
+        "week": 4,
+        "family": 9,
+        "hash": "6c76a96ea072c2a07985cf54db11d5e1d70f3b5182f05a1ae6331536f8bedfae"
+      },
+      {
+        "week": 4,
+        "family": 15,
+        "hash": "13b1789077f97a409192a97a9832f57b585b78bb028e921daf4674773540ec91"
+      },
+      {
+        "week": 4,
+        "family": 22,
+        "hash": "eaef64ce491a23867d498a043fbc694d031d04a8c3c66517f2c798999a64494c"
+      },
+      {
+        "week": 4,
+        "family": 19,
+        "hash": "375ef6e1198d8bc8988f9fd52bbce4deb7a21d4828a4177e3fc9aa7a1c89e139"
+      },
+      {
+        "week": 4,
+        "family": 20,
+        "hash": "03378e2187c35ff871ca45c63c34c13ade1c3052cfdac7123d3423b4a0b59f72"
+      },
+      {
+        "week": 4,
+        "family": 27,
+        "hash": "98beb45833f5915348f769c4cd7e513b05505aeee15cb000a37ace0b4bafdba3"
+      },
+      {
+        "week": 4,
+        "family": 7,
+        "hash": "f23a499d96874a33bf4015d4f5a67575563d2a3351eca1225cde3b4203d96db7"
+      },
+      {
+        "week": 4,
+        "family": 4,
+        "hash": "ec0667ec82f01a8c3e63304e07e3fae1c820f7393780594f05889a58825841ef"
+      },
+      {
+        "week": 4,
+        "family": 18,
+        "hash": "dce21556afc8b8c2ff9522fba106fb04227c1575e388cdba41462d4cf5b6a574"
+      },
+      {
+        "week": 4,
+        "family": 17,
+        "hash": "98bec30e989c591ba116aae886c40881652623431043974c56f37ad2db1a5f5a"
+      },
+      {
+        "week": 4,
+        "family": 25,
+        "hash": "45377b8e465b6a1b5f9c27c0993534ef2d3c9114670a3f259ff128dc5ecb38c0"
+      },
+      {
+        "week": 4,
+        "family": 26,
+        "hash": "febe46cad3a34fb9ec830581712b77127cda63d329829bceb6af69a702bc720f"
+      },
+      {
+        "week": 4,
+        "family": 23,
+        "hash": "abcc6f7c41a185d4472a5ef5e942c7e3b6b95af65c6b5d4d4d07484e3a04bb5a"
+      },
+      {
+        "week": 4,
+        "family": 28,
+        "hash": "37f0d1973137eeca055831adce6b9022d04aae4ed981573bb601ca657948bb28"
+      },
+      {
+        "week": 4,
+        "family": 21,
+        "hash": "d9ca2905683aabd66f1bbe4d0206f632b225f5bba3b8ddac409fd10707fa507e"
+      },
+      {
+        "week": 4,
+        "family": 29,
+        "hash": "1ebc6a1cef23118fa4ff194daf9bde0e1b19d0a82661c7f248faa9ca1387e3f2"
+      },
+      {
+        "week": 5,
+        "family": 4,
+        "hash": "fff75f84bbb3527942a53d41c7534e9e099f75563d3deffd18b62d93699dcb64"
+      },
+      {
+        "week": 5,
+        "family": 18,
+        "hash": "4c42c6b5fc9738ceb063ab0684795b0f5f938a297d4a150815ce6a4170096853"
+      },
+      {
+        "week": 5,
+        "family": 20,
+        "hash": "0e614320adfeb945b713388f1e53873dd42d10040cdca44591086da649327bf4"
+      },
+      {
+        "week": 5,
+        "family": 29,
+        "hash": "57ae7ce879ec6ad1afbabb662041b3253621ba90def63fb7bbbec701c0558ce1"
+      },
+      {
+        "week": 5,
+        "family": 2,
+        "hash": "5c197f635970f30f59832154178e736d1c96fcd1b8b13838c311b2b1e201423e"
+      },
+      {
+        "week": 5,
+        "family": 10,
+        "hash": "d453041bb11c141fa1cb33ae73e76e26a701d55003b2f7cb575b0cbaf53d8eb4"
+      },
+      {
+        "week": 5,
+        "family": 3,
+        "hash": "344302e04417bf09d170f14b45b8ae242629fb2688e15a1fc6ab9b82ea6953eb"
+      },
+      {
+        "week": 5,
+        "family": 6,
+        "hash": "6ccc37320bf264e5482497e438e451161666cbbc34e26e4151d5885ff416fcd1"
+      },
+      {
+        "week": 5,
+        "family": 19,
+        "hash": "c09dfa482d4dc2f644d68d1f5f5a21576bd71c43d4da4fde1fd1cc66cb0705ae"
+      },
+      {
+        "week": 5,
+        "family": 8,
+        "hash": "dca589f3b15c71f5a5527a1e4c8f961e44238bee72c5965c786e9cc6f77edc74"
+      },
+      {
+        "week": 5,
+        "family": 23,
+        "hash": "bdcef72d655eb5849fbffda186e72f4774fb76c244db73799f384d8c63deaa2b"
+      },
+      {
+        "week": 5,
+        "family": 21,
+        "hash": "56c5557288d8460af034386b3ac8f71b908eca43ae9aefde6a45dc46db2854cf"
+      },
+      {
+        "week": 5,
+        "family": 15,
+        "hash": "85e8c59f969aa8eea95bba16183f38af5d5b93c86277616cbbf8fedf4164eac0"
+      },
+      {
+        "week": 5,
+        "family": 26,
+        "hash": "f8d7e7bcf2082a1d182c5cca0c8a6894bf2f0d2e3cee405457acc5ada4537355"
+      },
+      {
+        "week": 5,
+        "family": 7,
+        "hash": "f88d0be6041cdef8d448153b44a23a33f09999b2ef6970c8b82929cda793e5fc"
+      },
+      {
+        "week": 5,
+        "family": 24,
+        "hash": "261b5e3d210b77ded35fa5fef2c93504fa4a944a755163bd47a6eba3501258fc"
+      },
+      {
+        "week": 5,
+        "family": 9,
+        "hash": "4f01980e3a6d56cf36e598f1b5044b092200afc673942e19d842a0d6352bd960"
+      },
+      {
+        "week": 5,
+        "family": 28,
+        "hash": "e95e080c6ed43c131cb0864d50ab4f7afe0fc21c6b1be212a387aa2179b2c9cd"
+      },
+      {
+        "week": 5,
+        "family": 1,
+        "hash": "8f26308dbcd18c49d2f8b2c1badd3718f7b0677a30c001811188469684c00c62"
+      },
+      {
+        "week": 5,
+        "family": 17,
+        "hash": "5161839cc55e4da8878346ba50256420b497665c69c3eaba7d450ba9e4c54410"
+      },
+      {
+        "week": 5,
+        "family": 14,
+        "hash": "ec87ea16a61c2f8af57f7fb4963839d408f1302ed351859bd951a067937c90cd"
+      },
+      {
+        "week": 5,
+        "family": 12,
+        "hash": "44b9885151ef57230b168c2925188a179986c8c3715ae7fb9d18736dc64632d7"
+      },
+      {
+        "week": 5,
+        "family": 25,
+        "hash": "b773aa105ef34fdfa1db39ac4eb3cc73ea6383794c2723049f95f633d50a20df"
+      },
+      {
+        "week": 5,
+        "family": 16,
+        "hash": "0ea2855b4b81a107525ae172b0fd029e9a342c401c2cf78506a80e8b95641b9c"
+      },
+      {
+        "week": 5,
+        "family": 30,
+        "hash": "4e1e250dfc115362db0293cd0f2451b49d5b574d3571cb1d6e66b2ae5967f3de"
+      },
+      {
+        "week": 5,
+        "family": 27,
+        "hash": "0b1cba14956a30c57370e4112ef187e64d0cb68c6e51c0889523c887a70e3b88"
+      },
+      {
+        "week": 5,
+        "family": 5,
+        "hash": "dba733902da47d27bb5282cf4e9f2a5a1879c84fb9cee9ca54f7fd5fe5ee97da"
+      },
+      {
+        "week": 5,
+        "family": 13,
+        "hash": "f13ab5631c2e96e921162da12b5b5e6ec6ec53bf04bc6e3b85ddf512393b3aca"
+      },
+      {
+        "week": 6,
+        "family": 2,
+        "hash": "435286849f0dc69d1973532c675e213c675c549cb8fe9862d3f5525541724c22"
+      },
+      {
+        "week": 6,
+        "family": 3,
+        "hash": "114e57f54b5b3394818e699b06acf2cc2339d7bdb82c1fa9f3e77925832885eb"
+      },
+      {
+        "week": 6,
+        "family": 11,
+        "hash": "82d04a41c9189d4c5556042aa57f86ddf13478751e8cffd02bbde2df155976a2"
+      },
+      {
+        "week": 6,
+        "family": 23,
+        "hash": "798dffbb42d5163f090047a59186455da283bdc22c98c7ee8faf74cf79019370"
+      },
+      {
+        "week": 6,
+        "family": 26,
+        "hash": "c148d0e9262c4fc6f09e51d84dfbf2101f82d0b969b5c384cfdf6769c3e9116e"
+      },
+      {
+        "week": 6,
+        "family": 16,
+        "hash": "504aa7f85df6438192cb34547e0223bf927b78eb518b70dfcaa9f6e733956eba"
+      },
+      {
+        "week": 6,
+        "family": 15,
+        "hash": "0b31df7b30eb59fac0145933a506e12574fafd5f70925ccdbb06e8d2954bbe0e"
+      },
+      {
+        "week": 6,
+        "family": 22,
+        "hash": "9b986e36b88a9164ddfaef875770e32a3b63be508eb5cd2c2aecb0b8835b9bfd"
+      },
+      {
+        "week": 6,
+        "family": 28,
+        "hash": "0c100ef6035609eef763939d383efc6cbd450363adcac356f2845550e74b5765"
+      },
+      {
+        "week": 6,
+        "family": 13,
+        "hash": "f3def8b658967b8b6f7926283b14525cf7f041e86e65bc60fe8b4d277a240b9d"
+      },
+      {
+        "week": 6,
+        "family": 30,
+        "hash": "6e7c33bb068a9b39ec9ace581e700191e9b871f83343c19a8a816e00980a2b74"
+      },
+      {
+        "week": 6,
+        "family": 19,
+        "hash": "a5b5b007b9a09be004d02b6c7e5fbe6828f48a05b354581fbfa9ae1fe912c1c1"
+      },
+      {
+        "week": 6,
+        "family": 24,
+        "hash": "92ffc1647b039289b7a6710c7b56622a5d01575d605324e02a43f84c2304c38c"
+      },
+      {
+        "week": 6,
+        "family": 17,
+        "hash": "ef139a12cca1e64fb0e3b82215b1eeaf8cd1c36afbb968f918ed5e4b928e3bbb"
+      },
+      {
+        "week": 6,
+        "family": 1,
+        "hash": "394f0d458954f6937f50626b1b21b559fc5ab23cc0ec9ab7ef900b58aac2a806"
+      },
+      {
+        "week": 6,
+        "family": 27,
+        "hash": "8f9b06183f8ced42a98afe804e2145099ffe3bdeada65b02828bf16a993ee381"
+      },
+      {
+        "week": 6,
+        "family": 8,
+        "hash": "86a529495947aa7cc21edf049edfb1f237fd077047f3429c5940f861b01403f4"
+      },
+      {
+        "week": 6,
+        "family": 10,
+        "hash": "89c1aa7cb5c8f9836f00f2474eedae0fd5b8dc67dcbc5d3daee1c90b03a8b5a6"
+      },
+      {
+        "week": 6,
+        "family": 18,
+        "hash": "0c1b643f6d91b4f21a4313ede8fbc30844a9d85c8ec1aec02d272fdd6ba3876a"
+      },
+      {
+        "week": 6,
+        "family": 25,
+        "hash": "1dc5da98097d593df72672c70084f061b5e2828c7e8ebf8815b66d0e22eb43cb"
+      },
+      {
+        "week": 6,
+        "family": 7,
+        "hash": "4c783b0fa35e40cd37d2c39e42530a2c0ffa88c16cd56c3d66f1af0fdaacd7f6"
+      },
+      {
+        "week": 6,
+        "family": 5,
+        "hash": "7e003a601b38ba448623ac3b493370af887d622ecf9d2fbdfa1a2a1b4669ec64"
+      },
+      {
+        "week": 6,
+        "family": 12,
+        "hash": "8d51a34639cc12e121b94c12df79d599fb4a37eb6a0acdc47c484ea2b742e63f"
+      },
+      {
+        "week": 6,
+        "family": 21,
+        "hash": "3f333cdeba464368d39dfbb660143a9596c10103ea9d97f72702dc3bf6130e43"
+      },
+      {
+        "week": 6,
+        "family": 6,
+        "hash": "7dc1e0050f54fd41cf7107ce8d37111a5751a544f2e76fb78c854db8c1ba59c1"
+      },
+      {
+        "week": 6,
+        "family": 4,
+        "hash": "6f512d01051e94faf98b3a4886e224e20927a0f0424260eda8d0ed48fdca0ee7"
+      },
+      {
+        "week": 6,
+        "family": 29,
+        "hash": "2b97b1de7590e2f4bc92ae33b225027c9b031be74c5941bc2a52286d35997fc9"
+      },
+      {
+        "week": 6,
+        "family": 14,
+        "hash": "b948292bda461ef6979e873ffc9f59311cf3f4c8119d6df5184e70c7b4d52b25"
+      }
+    ]
+  },
+  "sizeLimit": {
+    "id": 4,
+    "families": 40,
+    "refund": {
+      "hash": "fa669b6bb9897f83b7c99742c76de70bbe7bd5e92dbb78d1eb7e058680f1c2e0",
+      "pressedBy": "GBU3HBVDAYJCXYUMJCPDGQ3QMWCVJCSVWUKNJNKOYARXGYE5E2P6EHUX",
+      "perFamily": "800000000",
+      "familiesRefunded": 40,
+      "instructions": 8060936,
+      "entriesRead": 5,
+      "entriesWritten": 42,
+      "bytesWritten": 5940,
+      "eventBytes": 9912
+    }
+  },
+  "storageDaysLeft": [
+    130,
+    130,
+    130,
+    130,
+    130,
+    130,
+    130
+  ]
+}

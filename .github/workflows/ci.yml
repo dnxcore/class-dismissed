@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: stellar/stellar-cli@v30.0.1
+      - run: cargo fmt --all --check
+      - run: stellar contract build
+      - run: cargo clippy --workspace --all-targets --features class-dismissed/wasm-tests -- -D warnings
+      # The last tests run the built .wasm itself, under the network's per-transaction limits.
+      - run: cargo test --workspace --features class-dismissed/wasm-tests
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
+
+  # The whole product on a private Stellar network: deploy, then a real browser through the demo's
+  # thirty-family refund and a term made by hand.
+  end-to-end:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: stellar/stellar-cli@v30.0.1
+      - run: npm ci
+      - run: npm run demo:local -- --no-page
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-traces
+          path: test-results
