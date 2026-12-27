@@ -1,6 +1,6 @@
 # Class Dismissed
 
-<!-- DEMO_VIDEO -->
+https://github.com/user-attachments/assets/736b3975-588b-448a-a31c-c113b60c7ff0
 
 **Prepaid course fees that refund themselves when the classes stop.** Parents pay a term up front into a Stellar contract. It pays the teacher one week at a time, only for a week in which a class was opened and enough students checked in. After two weeks with no class, any one parent presses one button and every family gets its unused share back in the same transaction.
 
